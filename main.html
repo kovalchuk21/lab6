@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проєктний менеджмент — Головна</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Проєктний менеджмент</h1>
+    <p class="subtitle">Другий (магістерський) рівень вищої освіти</p>
+    <p class="subtitle">Галузь знань: D Бізнес, адміністрування та право &nbsp;|&nbsp; Спеціальність: D3 Менеджмент</p>
+    <p class="subtitle">Група: МНП-М-2025 &nbsp;|&nbsp; Виконав: Ковальчук Ігор</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="competencies.html">Компетентності</a></li>
+        <li><a href="components.html">Компоненти</a></li>
+        <li><a href="graph.html">Схема</a></li>
+        <li><a href="team.html">Робоча група</a></li>
+        <li><a href="reports.html">Звіти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <h2>Загальна інформація</h2>
+      <div class="table-scroll">
+      <table>
+        <tr>
+          <th>Параметр</th>
+          <th>Значення</th>
+        </tr>
+        <tr>
+          <td>Заклад вищої освіти</td>
+          <td>Івано-Франківський національний технічний університет нафти і газу</td>
+        </tr>
+        <tr>
+          <td>Ступінь вищої освіти</td>
+          <td>Другий (магістерський) рівень — Магістр менеджменту</td>
+        </tr>
+        <tr>
+          <td>Офіційна назва ОПП</td>
+          <td>Проєктний менеджмент</td>
+        </tr>
+        <tr>
+          <td>Тип програми</td>
+          <td>Освітньо-професійна</td>
+        </tr>
+        <tr>
+          <td>Обсяг програми</td>
+          <td>90 кредитів ЄКТС, диплом магістра</td>
+        </tr>
+        <tr>
+          <td>Форма здобуття</td>
+          <td>Очна (денна) та заочна — 1 рік 4 місяці</td>
+        </tr>
+        <tr>
+          <td>Мова викладання</td>
+          <td>Українська</td>
+        </tr>
+        <tr>
+          <td>Акредитація</td>
+          <td>Сертифікат № 3925 від 23.02.2023, чинний до 01.07.2028</td>
+        </tr>
+      </table>
+      </div>
+
+      <h2 id="meta">Мета освітньої програми</h2>
+      <p>Основною метою освітньої діяльності Університету за спеціальністю «Менеджмент» за освітнім рівнем магістр є професійна підготовка висококваліфікованих фахівців, здатних конкурувати на ринку праці та ефективно виконувати завдання інноваційного характеру відповідного рівня професійної діяльності, які орієнтовані на дослідження й розв'язання складних задач, що відносяться до областей управління проєктами та програмами у сфері матеріального (нематеріального) виробництва для задоволення потреб підприємств у різних галузях, науки, бізнесу, територіальних громад.</p>
+
+      <h2>Освітня програма (PDF)</h2>
+      <p style="text-align:center; color:#6B7280; font-size:0.9rem;">Офіційний документ освітньо-професійної програми «Проєктний менеджмент»</p>
+      <div class="iframe-wrapper">
+        <iframe
+          src="https://drive.google.com/file/d/YOUR_FILE_ID/preview"
+          title="Освітня програма Проєктний менеджмент PDF"
+          loading="lazy"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <p class="iframe-hint">
+        &#9432; Щоб переглянути PDF: завантажте файл <strong>D3_МНП_М_2025.pdf</strong> на Google Drive,
+        відкрийте доступ «Усім, хто має посилання» (лише перегляд), скопіюйте ID файлу з посилання
+        (<code>https://drive.google.com/file/d/<strong>ID</strong>/view</code>)
+        і замініть <code>YOUR_FILE_ID</code> в атрибуті <code>src</code> тега <code>&lt;iframe&gt;</code>.
+      </p>
+
+
+
+      <div class="form-wrapper">
+        <h2>Запит на навчальний план</h2>
+        <p style="text-align:center; font-size:0.9rem; color:#6B7280;">Заповніть форму, і ми надішлемо вам навчальний план програми</p>
+
+        <div class="form-group">
+          <label for="work-email">Робочий Email *</label>
+          <input
+            type="email"
+            id="work-email"
+            name="work_email"
+            placeholder="your@company.ua"
+            required
+            pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"
+          >
+        </div>
+
+        <fieldset>
+          <legend>Статус (оберіть один варіант)</legend>
+          <div class="radio-group">
+            <label><input type="radio" name="status" value="applicant"> Вступник</label>
+            <label><input type="radio" name="status" value="student"> Студент</label>
+            <label><input type="radio" name="status" value="employer"> Роботодавець</label>
+            <label><input type="radio" name="status" value="partner"> Партнер</label>
+          </div>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="messenger">Месенджер для зв'язку</label>
+          <div class="messenger-row">
+            <select id="messenger-type" name="messenger_type">
+              <option value="">— оберіть —</option>
+              <option value="telegram">Telegram</option>
+              <option value="viber">Viber</option>
+              <option value="whatsapp">WhatsApp</option>
+              <option value="signal">Signal</option>
+            </select>
+            <input
+              type="text"
+              id="messenger"
+              name="messenger_contact"
+              placeholder="@нік або номер телефону"
+            >
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="description">Опис запиту</label>
+          <textarea
+            id="description"
+            name="description"
+            placeholder="Вкажіть, яка інформація вас цікавить — конкретні дисципліни, форма навчання, терміни тощо…"
+          ></textarea>
+        </div>
+
+        <div class="form-submit">
+          <button type="button" onclick="handleFormSubmit()">Надіслати запит</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>Петро Петренко &copy; ІФНТУНГ, 2026 р.</p>
+  </footer>
+
+  <script>
+    function handleFormSubmit() {
+      const email = document.getElementById('work-email').value;
+      const pattern = /^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$/;
+      if (!email || !pattern.test(email)) {
+        alert('Будь ласка, введіть коректний email.');
+        return;
+      }
+      const status = document.querySelector('input[name="status"]:checked');
+      if (!status) {
+        alert('Будь ласка, оберіть статус.');
+        return;
+      }
+      alert('Дякуємо! Ваш запит надіслано. Ми зв\'яжемося з вами найближчим часом.');
+    }
+  </script>
+
+</body>
+</html>
